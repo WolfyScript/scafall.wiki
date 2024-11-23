@@ -26,7 +26,7 @@ The following table lists the current implementation status of the Data Componen
 | container                  | ⚫ | ⚫ | ----- |
 | container_loot             | ⚫ | ⚫ | ----- |
 | custom_data                | ⚫ | ⚫ | ----- |
-| custom_model_data          | 🟢 | 🟢 | ----- |
+| custom_model_data          | 🟢 | 🟢 | Changed in upcoming 1.21.4 |
 | custom_name                | 🟢 | 🟢 | ----- |
 | damage                     | 🟢 | 🟢 | ----- |
 | damage_resistant           | ⚫ | ⚫ | ----- |
