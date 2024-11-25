@@ -68,7 +68,7 @@ The following table lists the current implementation status of the Data Componen
 | repair_cost                | 🟢 | 🟢 | ----- |
 | stored_enchantments        | 🟢 | 🟢 | ----- |
 | suspicious_stew_effects    | ⚫ | ⚫ | ----- |
-| tool                       | ⚫ | ⚫ | ----- |
+| tool                       | 🟢 | ⚫ | ----- |
 | tooltip_style              | 🟢 | ⚫ | ----- |
 | trim                       | ⚫ | ⚫ | ----- |
 | unbreakable                | 🟢 | 🟢 | ----- |
