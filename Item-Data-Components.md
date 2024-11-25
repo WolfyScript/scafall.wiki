@@ -69,7 +69,7 @@ The following table lists the current implementation status of the Data Componen
 | stored_enchantments        | 🟢 | 🟢 | ----- |
 | suspicious_stew_effects    | ⚫ | ⚫ | ----- |
 | tool                       | ⚫ | ⚫ | ----- |
-| tooltip_style              | ⚫ | ⚫ | ----- |
+| tooltip_style              | 🟢 | ⚫ | ----- |
 | trim                       | ⚫ | ⚫ | ----- |
 | unbreakable                | 🟢 | 🟢 | ----- |
 | use_cooldown               | ⚫ | ⚫ | ----- |
