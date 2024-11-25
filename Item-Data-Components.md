@@ -33,14 +33,14 @@ The following table lists the current implementation status of the Data Componen
 | debug_stick_state          | ⚫ | ⚫ | ----- |
 | death_protection           | ⚫ | ⚫ | ----- |
 | dyed_color                 | 🟢 | 🟢 | ----- |
-| enchantable                | ⚫ | ⚫ | ----- |
+| enchantable                | 🟢 | ⚫ | ----- |
 | enchantment_glint_override | 🟢 | 🟢 | ----- |
 | enchantments               | 🟢 | 🟢 | ----- |
 | entity_data                | ⚫ | ⚫ | ----- |
 | equippable                 | ⚫ | ⚫ | ----- |
 | firework_explosion         | 🔵 | ⚫ | ----- |
 | fireworks                  | 🔵 | ⚫ | ----- |
-| food                       | ⚫ | ⚫ | ----- |
+| food                       | 🟢 | ⚫ | ----- |
 | glider                     | ⚫ | ⚫ | ----- |
 | hide_additional_tooltip    | ⚫ | ⚫ | ----- |
 | hide_tooltip               | ⚫ | ⚫ | ----- |
