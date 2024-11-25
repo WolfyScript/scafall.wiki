@@ -37,7 +37,7 @@ The following table lists the current implementation status of the Data Componen
 | enchantment_glint_override | 🟢 | 🟢 | ----- |
 | enchantments               | 🟢 | 🟢 | ----- |
 | entity_data                | ⚫ | ⚫ | ----- |
-| equippable                 | ⚫ | ⚫ | ----- |
+| equippable                 | 🔵 | ⚫ | ----- |
 | firework_explosion         | 🔵 | ⚫ | ----- |
 | fireworks                  | 🔵 | ⚫ | ----- |
 | food                       | 🟢 | ⚫ | ----- |
