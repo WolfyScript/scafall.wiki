@@ -41,7 +41,7 @@ The following table lists the current implementation status of the Data Componen
 | firework_explosion         | 🔵 | ⚫ | ----- |
 | fireworks                  | 🔵 | ⚫ | ----- |
 | food                       | 🟢 | ⚫ | ----- |
-| glider                     | ⚫ | ⚫ | ----- |
+| glider                     | 🟢 | ⚫ | ----- |
 | hide_additional_tooltip    | ⚫ | ⚫ | ----- |
 | hide_tooltip               | ⚫ | ⚫ | ----- |
 | instrument                 | 🟢 | 🟢 | ----- |
@@ -56,10 +56,10 @@ The following table lists the current implementation status of the Data Componen
 | map_decorations            | ⚫ | ⚫ | ----- |
 | map_id                     | 🟢 | ⚫ | ----- |
 | max_damage                 | ⚫ | ⚫ | ----- |
-| max_stack_size             | ⚫ | ⚫ | ----- |
+| max_stack_size             | 🟢 | ⚫ | ----- |
 | note_block_sound           | 🟢 | 🟢 | ----- |
 | ominous_bottle_amplifier   | ⚫ | ⚫ | ----- |
-| pot_decorations            | 🟢 | 🟢 | ----- |
+| pot_decorations            | 🔵 | 🟢 | ----- |
 | potion_contents            | ⚫ | ⚫ | ----- |
 | profile                    | 🔵 | 🔵 | ----- |
 | rarity                     | ⚫ | ⚫ | ----- |
