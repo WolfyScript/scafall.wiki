@@ -3,9 +3,18 @@ Scafall distinguishes between **ItemStack** (mutable) and **ItemStackSnapshot** 
 ## ItemStack
 ItemStacks are mutable and data components on the ItemStack can be fetched, set, and removed.
 > operations: `set`, `get`, `remove`
+
+#### Creating an ItemStack
+```kotlin
+import com.wolfyscript.scafall.wrappers.world.items.ItemStack
+import com.wolfyscript.scafall.identifier.Key
+
+val stack = ItemStack.of(Key.key(Key.MINECRAFT_NAMESPACE, "stick"))
+```
+
 #### Create an immutable copy
 ```kotlin
-val immutableStack = snapshot.snapshot()
+val immutableStack = stack.snapshot()
 ```
 
 ## ItemStackSnapshot
@@ -23,17 +32,11 @@ Since it is cross-platform, the provided data is converted and applied to the It
 > When you get the data from a **ItemStackLike** (mutable/immutable) then changes to that data are not reflected on the **ItemStackLike**.  
 > For changes to be applied, the data needs to be set to the **ItemStack** again.
 
-#### Creating an ItemStack
-```kotlin
-import com.wolfyscript.scafall.wrappers.world.items.ItemStack
-import com.wolfyscript.scafall.identifier.Key
-
-val stack = ItemStack.of(Key.key(Key.MINECRAFT_NAMESPACE, "stick"))
-```
 
 #### Applying data
 ```kotlin
 import com.wolfyscript.scafall.data.ItemStackDataKeys
+import com.wolfyscript.scafall.deserialize
 
 // Specify a custom name for the item using the MiniMessage extension function
 stack.set(ItemStackDataKeys.CUSTOM_NAME, "<purple><b>Special Stick".deserialize())
