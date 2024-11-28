@@ -136,3 +136,13 @@ The following table lists the current implementation status of the Data Componen
 | use_remainder              | ⚫ | ⚫ | ----- |
 | writable_book_content      | ⚫ | ⚫ | ----- |
 | written_book_content       | ⚫ | ⚫ | ----- |
+
+# ItemStackConfig
+> [!warning]
+> This is not yet implemented. It is a planned feature for the API. (Replacement for CustomItems in WolfyUtils)
+
+ItemStackConfigs wrap a ItemStack and provide additional configuration options, such as overrides.
+These overrides are able to modify the data of the wrapped **ItemStack**. They are only applied when required and can take context into account, such as the player, world, scoreboard, etc.
+
+When saved to a config, the **ItemStack** is saved as is with its full data (SNBT), and the overrides are saved in a separate list.  
+When loaded from config both are loaded separately, meaning overrides are not directly applied.
