@@ -105,8 +105,8 @@ The following table lists the current implementation status of the Data Componen
 | fireworks                  | 🔵 | ⚫ | ----- |
 | food                       | 🟢 | ⚫ | ----- |
 | glider                     | 🟢 | ⚫ | ----- |
-| hide_additional_tooltip    | ⚫ | ⚫ | ----- |
-| hide_tooltip               | ⚫ | ⚫ | ----- |
+| hide_additional_tooltip    | 🟢 | ⚫ | ----- |
+| hide_tooltip               | 🟢 | ⚫ | ----- |
 | instrument                 | 🟢 | 🟢 | ----- |
 | intangible_projectile      | 🟢 | 🟢 | ----- |
 | item_model                 | 🟢 | ⚫ | ----- |
@@ -118,7 +118,7 @@ The following table lists the current implementation status of the Data Componen
 | map_color                  | ⚫ | ⚫ | ----- |
 | map_decorations            | ⚫ | ⚫ | ----- |
 | map_id                     | 🟢 | ⚫ | ----- |
-| max_damage                 | ⚫ | ⚫ | ----- |
+| max_damage                 | 🟢 | ⚫ | ----- |
 | max_stack_size             | 🟢 | ⚫ | ----- |
 | note_block_sound           | 🟢 | 🟢 | ----- |
 | ominous_bottle_amplifier   | ⚫ | ⚫ | ----- |
