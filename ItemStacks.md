@@ -90,7 +90,7 @@ The following table lists the current implementation status of the Data Componen
 | container_loot             | ⚫ | ⚫ | ⚫ | ----- |
 | custom_data                | ⚫ | ⚫ | ⚫ | ----- |
 | custom_model_data          | 🟢 | ⚫ | 🟢 | [Changed in upcoming 1.21.4](https://minecraft.wiki/w/Data_component_format#custom_model_data) |
-| custom_name                | 🟢 | ⚫ | 🟢 | ----- |
+| custom_name                | 🟢 | 🟢 | 🟢 | ----- |
 | damage                     | 🟢 | 🟢 | 🟢 | ----- |
 | damage_resistant           | ⚫ | ⚫ | ⚫ | ----- |
 | debug_stick_state          | ⚫ | ⚫ | ⚫ | ----- |
@@ -104,17 +104,17 @@ The following table lists the current implementation status of the Data Componen
 | firework_explosion         | 🔵 | ⚫ | ⚫ | ----- |
 | fireworks                  | 🔵 | ⚫ | ⚫ | ----- |
 | food                       | 🟢 | ⚫ | ⚫ | ----- |
-| glider                     | 🟢 | ⚫ | ⚫ | ----- |
+| glider                     | 🟢 | 🟢 | ⚫ | ----- |
 | hide_additional_tooltip    | 🟢 | ⚫ | ⚫ | ----- |
 | hide_tooltip               | 🟢 | ⚫ | ⚫ | ----- |
 | instrument                 | 🟢 | 🟢 | 🟢 | ----- |
 | intangible_projectile      | 🟢 | ⚫ | 🟢 | ----- |
-| item_model                 | 🟢 | ⚫ | ⚫ | ----- |
-| item_name                  | 🟢 | ⚫ | ⚫ | ----- |
+| item_model                 | 🟢 | 🟢 | ⚫ | ----- |
+| item_name                  | 🟢 | 🟢 | ⚫ | ----- |
 | jukebox_playable           | ⚫ | ⚫ | ⚫ | ----- |
 | lock                       | ⚫ | ⚫ | ⚫ | ----- |
 | lodestone_tracker          | ⚫ | ⚫ | ⚫ | ----- |
-| lore                       | 🟢 | ⚫ | 🟢 | ----- |
+| lore                       | 🟢 | 🟢 | 🟢 | ----- |
 | map_color                  | ⚫ | ⚫ | ⚫ | ----- |
 | map_decorations            | ⚫ | ⚫ | ⚫ | ----- |
 | map_id                     | 🟢 | 🟢 | ⚫ | ----- |
