@@ -120,7 +120,7 @@ The following table lists the current implementation status of the Data Componen
 | map_id                     | 🟢 | 🟢 | ⚫ | ----- |
 | max_damage                 | 🟢 | 🟢 | ⚫ | ----- |
 | max_stack_size             | 🟢 | 🟢 | ⚫ | ----- |
-| note_block_sound           | 🟢 | ⚫ | 🟢 | ----- |
+| note_block_sound           | 🟢 | 🟢 | 🟢 | ----- |
 | ominous_bottle_amplifier   | ⚫ | ⚫ | ⚫ | ----- |
 | pot_decorations            | 🔵 | 🟢 | 🟢 | ----- |
 | potion_contents            | ⚫ | ⚫ | ⚫ | ----- |
