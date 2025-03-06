@@ -107,7 +107,7 @@ The following table lists the current implementation status of the Data Componen
 | glider                     | 🟢 | ⚫ | ⚫ | ----- |
 | hide_additional_tooltip    | 🟢 | ⚫ | ⚫ | ----- |
 | hide_tooltip               | 🟢 | ⚫ | ⚫ | ----- |
-| instrument                 | 🟢 | ⚫ | 🟢 | ----- |
+| instrument                 | 🟢 | 🟢 | 🟢 | ----- |
 | intangible_projectile      | 🟢 | ⚫ | 🟢 | ----- |
 | item_model                 | 🟢 | ⚫ | ⚫ | ----- |
 | item_name                  | 🟢 | ⚫ | ⚫ | ----- |
@@ -117,7 +117,7 @@ The following table lists the current implementation status of the Data Componen
 | lore                       | 🟢 | ⚫ | 🟢 | ----- |
 | map_color                  | ⚫ | ⚫ | ⚫ | ----- |
 | map_decorations            | ⚫ | ⚫ | ⚫ | ----- |
-| map_id                     | 🟢 | ⚫ | ⚫ | ----- |
+| map_id                     | 🟢 | 🟢 | ⚫ | ----- |
 | max_damage                 | 🟢 | 🟢 | ⚫ | ----- |
 | max_stack_size             | 🟢 | 🟢 | ⚫ | ----- |
 | note_block_sound           | 🟢 | ⚫ | 🟢 | ----- |
@@ -126,7 +126,7 @@ The following table lists the current implementation status of the Data Componen
 | potion_contents            | ⚫ | ⚫ | ⚫ | ----- |
 | profile                    | 🔵 | ⚫ | 🔵 | ----- |
 | rarity                     | ⚫ | ⚫ | ⚫ | ----- |
-| recipes                    | 🟢 | ⚫ | 🔴 | Couldn't find API in Sponge to get recipes |
+| recipes                    | 🟢 | 🟢 | 🔴 | Couldn't find API in Sponge to get recipes |
 | repairable                 | ⚫ | ⚫ | ⚫ | ----- |
 | repair_cost                | 🟢 | 🟢 | 🟢 | ----- |
 | stored_enchantments        | 🟢 | ⚫ | 🟢 | ----- |
