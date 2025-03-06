@@ -97,7 +97,7 @@ The following table lists the current implementation status of the Data Componen
 | death_protection           | ⚫ | ⚫ | ⚫ | ----- |
 | dyed_color                 | 🟢 | ⚫ | 🟢 | ----- |
 | enchantable                | 🟢 | ⚫ | ⚫ | ----- |
-| enchantment_glint_override | 🟢 | ⚫ | 🟢 | ----- |
+| enchantment_glint_override | 🟢 | 🟢 | 🟢 | ----- |
 | enchantments               | 🟢 | ⚫ | 🟢 | ----- |
 | entity_data                | ⚫ | ⚫ | ⚫ | ----- |
 | equippable                 | 🔵 | ⚫ | ⚫ | ----- |
@@ -122,7 +122,7 @@ The following table lists the current implementation status of the Data Componen
 | max_stack_size             | 🟢 | 🟢 | ⚫ | ----- |
 | note_block_sound           | 🟢 | ⚫ | 🟢 | ----- |
 | ominous_bottle_amplifier   | ⚫ | ⚫ | ⚫ | ----- |
-| pot_decorations            | 🔵 | ⚫ | 🟢 | ----- |
+| pot_decorations            | 🔵 | 🟢 | 🟢 | ----- |
 | potion_contents            | ⚫ | ⚫ | ⚫ | ----- |
 | profile                    | 🔵 | ⚫ | 🔵 | ----- |
 | rarity                     | ⚫ | ⚫ | ⚫ | ----- |
