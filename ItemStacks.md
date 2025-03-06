@@ -75,8 +75,8 @@ The following table lists the current implementation status of the Data Componen
 | Data Component             | Spigot | Paper | Sponge | Notes |
 | --------------             | ------ | ----- | ------ | ----- |
 | attribute_modifiers        | 🔵 | ⚫ | 🔵 | ----- |
-| banner_patterns            | 🟢 | ⚫ | 🟢 | ----- |
-| base_color                 | 🟢 | ⚫ | 🟢 | ----- |
+| banner_patterns            | 🟢 | 🟢 | 🟢 | ----- |
+| base_color                 | 🟢 | 🟢 | 🟢 | ----- |
 | bees                       | ⚫ | ⚫ | ⚫ | ----- |
 | block_entity_data          | ⚫ | ⚫ | ⚫ | ----- |
 | block_state                | ⚫ | ⚫ | ⚫ | ----- |
@@ -91,7 +91,7 @@ The following table lists the current implementation status of the Data Componen
 | custom_data                | ⚫ | ⚫ | ⚫ | ----- |
 | custom_model_data          | 🟢 | ⚫ | 🟢 | [Changed in upcoming 1.21.4](https://minecraft.wiki/w/Data_component_format#custom_model_data) |
 | custom_name                | 🟢 | ⚫ | 🟢 | ----- |
-| damage                     | 🟢 | ⚫ | 🟢 | ----- |
+| damage                     | 🟢 | 🟢 | 🟢 | ----- |
 | damage_resistant           | ⚫ | ⚫ | ⚫ | ----- |
 | debug_stick_state          | ⚫ | ⚫ | ⚫ | ----- |
 | death_protection           | ⚫ | ⚫ | ⚫ | ----- |
@@ -118,8 +118,8 @@ The following table lists the current implementation status of the Data Componen
 | map_color                  | ⚫ | ⚫ | ⚫ | ----- |
 | map_decorations            | ⚫ | ⚫ | ⚫ | ----- |
 | map_id                     | 🟢 | ⚫ | ⚫ | ----- |
-| max_damage                 | 🟢 | ⚫ | ⚫ | ----- |
-| max_stack_size             | 🟢 | ⚫ | ⚫ | ----- |
+| max_damage                 | 🟢 | 🟢 | ⚫ | ----- |
+| max_stack_size             | 🟢 | 🟢 | ⚫ | ----- |
 | note_block_sound           | 🟢 | ⚫ | 🟢 | ----- |
 | ominous_bottle_amplifier   | ⚫ | ⚫ | ⚫ | ----- |
 | pot_decorations            | 🔵 | ⚫ | 🟢 | ----- |
@@ -128,13 +128,13 @@ The following table lists the current implementation status of the Data Componen
 | rarity                     | ⚫ | ⚫ | ⚫ | ----- |
 | recipes                    | 🟢 | ⚫ | 🔴 | Couldn't find API in Sponge to get recipes |
 | repairable                 | ⚫ | ⚫ | ⚫ | ----- |
-| repair_cost                | 🟢 | ⚫ | 🟢 | ----- |
+| repair_cost                | 🟢 | 🟢 | 🟢 | ----- |
 | stored_enchantments        | 🟢 | ⚫ | 🟢 | ----- |
 | suspicious_stew_effects    | ⚫ | ⚫ | ⚫ | ----- |
 | tool                       | 🟢 | ⚫ | ⚫ | ----- |
 | tooltip_style              | 🟢 | ⚫ | ⚫ | ----- |
 | trim                       | ⚫ | ⚫ | ⚫ | ----- |
-| unbreakable                | 🟢 | ⚫ | 🟢 | ----- |
+| unbreakable                | 🟢 | 🟢 | 🟢 | ----- |
 | use_cooldown               | ⚫ | ⚫ | ⚫ | ----- |
 | use_remainder              | ⚫ | ⚫ | ⚫ | ----- |
 | writable_book_content      | ⚫ | ⚫ | ⚫ | ----- |
