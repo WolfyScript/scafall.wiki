@@ -74,7 +74,7 @@ The following table lists the current implementation status of the Data Componen
 
 | Data Component             | Spigot | Paper | Sponge | Notes |
 | --------------             | ------ | ----- | ------ | ----- |
-| attribute_modifiers        | 🔵 | ⚫ | 🔵 | ----- |
+| attribute_modifiers        | 🔵 | 🔵 | 🔵 | ----- |
 | banner_patterns            | 🟢 | 🟢 | 🟢 | ----- |
 | base_color                 | 🟢 | 🟢 | 🟢 | ----- |
 | bees                       | ⚫ | ⚫ | ⚫ | ----- |
