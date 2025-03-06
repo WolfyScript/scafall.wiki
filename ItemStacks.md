@@ -66,7 +66,7 @@ Not all Data Components have a converter implemented on each platform, due to li
 
 The following table lists the current implementation status of the Data Component Converters:
 
-⚫ — Not implemented  
+⚪ — Not implemented  
 🟢 — Implemented  
 🔵 — Partly implemented / WIP / Untested  
 🟠 — Implemented with limitations (e.g. loss of information)  
@@ -77,7 +77,7 @@ The following table lists the current implementation status of the Data Componen
 | attribute_modifiers        | 🔵 | 🔵 | 🔵 | ----- |
 | banner_patterns            | 🟢 | 🟢 | 🟢 | ----- |
 | base_color                 | 🟢 | 🟢 | 🟢 | ----- |
-| bees                       | ⚫ | ⚫ | ⚫ | ----- |
+| bees                       | ⚪ | ⚪ | ⚪ | ----- |
 | block_entity_data          | ⚫ | ⚫ | ⚫ | ----- |
 | block_state                | ⚫ | ⚫ | ⚫ | ----- |
 | bucket_entity_data         | ⚫ | ⚫ | ⚫ | ----- |
