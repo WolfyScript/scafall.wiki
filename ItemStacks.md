@@ -81,10 +81,10 @@ The following table lists the current implementation status of the Data Componen
 | block_entity_data          | ⚫ | ⚫ | ⚫ | ----- |
 | block_state                | ⚫ | ⚫ | ⚫ | ----- |
 | bucket_entity_data         | ⚫ | ⚫ | ⚫ | ----- |
-| bundle_contents            | 🟢 | ⚫ | ⚫ | ----- |
+| bundle_contents            | 🟢 | 🟢 | ⚫ | ----- |
 | can_break                  | 🟠 | ⚫ | 🟠 | Block preconditions are missing |
 | can_place_on               | 🟠 | ⚫ | 🟠 | Block preconditions are missing |
-| charged_projectiles        | 🟢 | ⚫ | 🟢 | ----- |
+| charged_projectiles        | 🟢 | 🟢 | 🟢 | ----- |
 | consumable                 | ⚫ | ⚫ | ⚫ | ----- |
 | container                  | ⚫ | 🟢 | ⚫ | ----- |
 | container_loot             | ⚫ | 🟢 | ⚫ | ----- |
