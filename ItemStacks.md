@@ -86,8 +86,8 @@ The following table lists the current implementation status of the Data Componen
 | can_place_on               | 🟠 | ⚫ | 🟠 | Block preconditions are missing |
 | charged_projectiles        | 🟢 | ⚫ | 🟢 | ----- |
 | consumable                 | ⚫ | ⚫ | ⚫ | ----- |
-| container                  | ⚫ | ⚫ | ⚫ | ----- |
-| container_loot             | ⚫ | ⚫ | ⚫ | ----- |
+| container                  | ⚫ | 🟢 | ⚫ | ----- |
+| container_loot             | ⚫ | 🟢 | ⚫ | ----- |
 | custom_data                | ⚫ | ⚫ | ⚫ | ----- |
 | custom_model_data          | 🟢 | ⚫ | 🟢 | [Changed in upcoming 1.21.4](https://minecraft.wiki/w/Data_component_format#custom_model_data) |
 | custom_name                | 🟢 | 🟢 | 🟢 | ----- |
