@@ -92,7 +92,7 @@ The following table lists the current implementation status of the Data Componen
 | custom_model_data          | 🟢 | ⚫ | 🟢 | [Changed in upcoming 1.21.4](https://minecraft.wiki/w/Data_component_format#custom_model_data) |
 | custom_name                | 🟢 | 🟢 | 🟢 | ----- |
 | damage                     | 🟢 | 🟢 | 🟢 | ----- |
-| damage_resistant           | ⚫ | ⚫ | ⚫ | ----- |
+| damage_resistant           | ⚫ | 🟢 | ⚫ | ----- |
 | debug_stick_state          | ⚫ | ⚫ | ⚫ | ----- |
 | death_protection           | ⚫ | ⚫ | ⚫ | ----- |
 | dyed_color                 | 🟢 | ⚫ | 🟢 | ----- |
@@ -127,7 +127,7 @@ The following table lists the current implementation status of the Data Componen
 | profile                    | 🔵 | ⚫ | 🔵 | ----- |
 | rarity                     | ⚫ | ⚫ | ⚫ | ----- |
 | recipes                    | 🟢 | 🟢 | 🔴 | Couldn't find API in Sponge to get recipes |
-| repairable                 | ⚫ | ⚫ | ⚫ | ----- |
+| repairable                 | ⚫ | 🟢 | ⚫ | ----- |
 | repair_cost                | 🟢 | 🟢 | 🟢 | ----- |
 | stored_enchantments        | 🟢 | ⚫ | 🟢 | ----- |
 | suspicious_stew_effects    | ⚫ | ⚫ | ⚫ | ----- |
