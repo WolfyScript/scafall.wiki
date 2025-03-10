@@ -105,8 +105,8 @@ The following table lists the current implementation status of the Data Componen
 | fireworks                  | 🔵 | ⚫ | ⚫ | ----- |
 | food                       | 🟢 | ⚫ | ⚫ | ----- |
 | glider                     | 🟢 | 🟢 | ⚫ | ----- |
-| hide_additional_tooltip    | 🟢 | ⚫ | ⚫ | ----- |
-| hide_tooltip               | 🟢 | ⚫ | ⚫ | ----- |
+| hide_additional_tooltip    | 🟢 | 🟢 | ⚫ | ----- |
+| hide_tooltip               | 🟢 | 🟢 | ⚫ | ----- |
 | instrument                 | 🟢 | 🟢 | 🟢 | ----- |
 | intangible_projectile      | 🟢 | ⚫ | 🟢 | ----- |
 | item_model                 | 🟢 | 🟢 | ⚫ | ----- |
@@ -125,7 +125,7 @@ The following table lists the current implementation status of the Data Componen
 | pot_decorations            | 🔵 | 🟢 | 🟢 | ----- |
 | potion_contents            | ⚫ | ⚫ | ⚫ | ----- |
 | profile                    | 🔵 | ⚫ | 🔵 | ----- |
-| rarity                     | ⚫ | ⚫ | ⚫ | ----- |
+| rarity                     | ⚫ | 🟢 | ⚫ | ----- |
 | recipes                    | 🟢 | 🟢 | 🔴 | Couldn't find API in Sponge to get recipes |
 | repairable                 | ⚫ | 🟢 | ⚫ | ----- |
 | repair_cost                | 🟢 | 🟢 | 🟢 | ----- |
