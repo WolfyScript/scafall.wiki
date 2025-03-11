@@ -121,7 +121,7 @@ The following table lists the current implementation status of the Data Componen
 | max_damage                 | 🟢 | 🟢 | ⚫ | ----- |
 | max_stack_size             | 🟢 | 🟢 | ⚫ | ----- |
 | note_block_sound           | 🟢 | 🟢 | 🟢 | ----- |
-| ominous_bottle_amplifier   | ⚫ | ⚫ | ⚫ | ----- |
+| ominous_bottle_amplifier   | ⚫ | 🟢 | ⚫ | ----- |
 | pot_decorations            | 🔵 | 🟢 | 🟢 | ----- |
 | potion_contents            | ⚫ | ⚫ | ⚫ | ----- |
 | profile                    | 🔵 | ⚫ | 🔵 | ----- |
@@ -130,7 +130,7 @@ The following table lists the current implementation status of the Data Componen
 | repairable                 | ⚫ | 🟢 | ⚫ | ----- |
 | repair_cost                | 🟢 | 🟢 | 🟢 | ----- |
 | stored_enchantments        | 🟢 | ⚫ | 🟢 | ----- |
-| suspicious_stew_effects    | ⚫ | ⚫ | ⚫ | ----- |
+| suspicious_stew_effects    | ⚫ | 🟢 | ⚫ | ----- |
 | tool                       | 🟢 | ⚫ | ⚫ | ----- |
 | tooltip_style              | 🟢 | ⚫ | ⚫ | ----- |
 | trim                       | ⚫ | ⚫ | ⚫ | ----- |
