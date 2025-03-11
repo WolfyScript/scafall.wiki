@@ -94,7 +94,7 @@ The following table lists the current implementation status of the Data Componen
 | damage                     | 🟢 | 🟢 | 🟢 | ----- |
 | damage_resistant           | ⚫ | 🟢 | ⚫ | ----- |
 | debug_stick_state          | ⚫ | ⚫ | ⚫ | ----- |
-| death_protection           | ⚫ | ⚫ | ⚫ | ----- |
+| death_protection           | ⚫ | 🟢 | ⚫ | ----- |
 | dyed_color                 | 🟢 | ⚫ | 🟢 | ----- |
 | enchantable                | 🟢 | ⚫ | ⚫ | ----- |
 | enchantment_glint_override | 🟢 | 🟢 | 🟢 | ----- |
