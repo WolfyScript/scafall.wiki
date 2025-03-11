@@ -98,7 +98,7 @@ The following table lists the current implementation status of the Data Componen
 | dyed_color                 | 🟢 | ⚫ | 🟢 | ----- |
 | enchantable                | 🟢 | 🟢 | ⚫ | ----- |
 | enchantment_glint_override | 🟢 | 🟢 | 🟢 | ----- |
-| enchantments               | 🟢 | ⚫ | 🟢 | ----- |
+| enchantments               | 🟢 | 🟢 | 🟢 | ----- |
 | entity_data                | ⚫ | ⚫ | ⚫ | ----- |
 | equippable                 | 🔵 | ⚫ | ⚫ | ----- |
 | firework_explosion         | 🔵 | ⚫ | ⚫ | ----- |
@@ -129,7 +129,7 @@ The following table lists the current implementation status of the Data Componen
 | recipes                    | 🟢 | 🟢 | 🔴 | Couldn't find API in Sponge to get recipes |
 | repairable                 | ⚫ | 🟢 | ⚫ | ----- |
 | repair_cost                | 🟢 | 🟢 | 🟢 | ----- |
-| stored_enchantments        | 🟢 | ⚫ | 🟢 | ----- |
+| stored_enchantments        | 🟢 | 🟢 | 🟢 | ----- |
 | suspicious_stew_effects    | ⚫ | 🟢 | ⚫ | ----- |
 | tool                       | 🟢 | ⚫ | ⚫ | ----- |
 | tooltip_style              | 🟢 | 🟢 | ⚫ | ----- |
