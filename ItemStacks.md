@@ -103,7 +103,7 @@ The following table lists the current implementation status of the Data Componen
 | equippable                 | 🔵 | ⚫ | ⚫ | ----- |
 | firework_explosion         | 🔵 | ⚫ | ⚫ | ----- |
 | fireworks                  | 🔵 | ⚫ | ⚫ | ----- |
-| food                       | 🟢 | ⚫ | ⚫ | ----- |
+| food                       | 🟢 | 🟢 | ⚫ | ----- |
 | glider                     | 🟢 | 🟢 | ⚫ | ----- |
 | hide_additional_tooltip    | 🟢 | 🟢 | ⚫ | ----- |
 | hide_tooltip               | 🟢 | 🟢 | ⚫ | ----- |
@@ -131,7 +131,7 @@ The following table lists the current implementation status of the Data Componen
 | repair_cost                | 🟢 | 🟢 | 🟢 | ----- |
 | stored_enchantments        | 🟢 | 🟢 | 🟢 | ----- |
 | suspicious_stew_effects    | ⚫ | 🟢 | ⚫ | ----- |
-| tool                       | 🟢 | ⚫ | ⚫ | ----- |
+| tool                       | 🟢 | 🟢 | ⚫ | ----- |
 | tooltip_style              | 🟢 | 🟢 | ⚫ | ----- |
 | trim                       | ⚫ | ⚫ | ⚫ | ----- |
 | unbreakable                | 🟢 | 🟢 | 🟢 | ----- |
