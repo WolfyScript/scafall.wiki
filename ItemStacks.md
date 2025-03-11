@@ -115,7 +115,7 @@ The following table lists the current implementation status of the Data Componen
 | lock                       | ⚫ | ⚫ | ⚫ | ----- |
 | lodestone_tracker          | ⚫ | ⚫ | ⚫ | ----- |
 | lore                       | 🟢 | 🟢 | 🟢 | ----- |
-| map_color                  | ⚫ | ⚫ | ⚫ | ----- |
+| map_color                  | ⚫ | 🟢 | ⚫ | ----- |
 | map_decorations            | ⚫ | ⚫ | ⚫ | ----- |
 | map_id                     | 🟢 | 🟢 | ⚫ | ----- |
 | max_damage                 | 🟢 | 🟢 | ⚫ | ----- |
@@ -133,7 +133,7 @@ The following table lists the current implementation status of the Data Componen
 | suspicious_stew_effects    | ⚫ | 🟢 | ⚫ | ----- |
 | tool                       | 🟢 | 🟢 | ⚫ | ----- |
 | tooltip_style              | 🟢 | 🟢 | ⚫ | ----- |
-| trim                       | ⚫ | ⚫ | ⚫ | ----- |
+| trim                       | ⚫ | 🟢 | ⚫ | ----- |
 | unbreakable                | 🟢 | 🟢 | 🟢 | ----- |
 | use_cooldown               | ⚫ | ⚫ | ⚫ | ----- |
 | use_remainder              | ⚫ | ⚫ | ⚫ | ----- |
