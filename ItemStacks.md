@@ -85,7 +85,7 @@ The following table lists the current implementation status of the Data Componen
 | can_break                  | 🟠 | ⚫ | 🟠 | Block preconditions are missing |
 | can_place_on               | 🟠 | ⚫ | 🟠 | Block preconditions are missing |
 | charged_projectiles        | 🟢 | 🟢 | 🟢 | ----- |
-| consumable                 | ⚫ | ⚫ | ⚫ | ----- |
+| consumable                 | ⚫ | 🟢 | ⚫ | ----- |
 | container                  | ⚫ | 🟢 | ⚫ | ----- |
 | container_loot             | ⚫ | 🟢 | ⚫ | ----- |
 | custom_data                | ⚫ | ⚫ | ⚫ | ----- |
@@ -96,7 +96,7 @@ The following table lists the current implementation status of the Data Componen
 | debug_stick_state          | ⚫ | ⚫ | ⚫ | ----- |
 | death_protection           | ⚫ | 🟢 | ⚫ | ----- |
 | dyed_color                 | 🟢 | ⚫ | 🟢 | ----- |
-| enchantable                | 🟢 | ⚫ | ⚫ | ----- |
+| enchantable                | 🟢 | 🟢 | ⚫ | ----- |
 | enchantment_glint_override | 🟢 | 🟢 | 🟢 | ----- |
 | enchantments               | 🟢 | ⚫ | 🟢 | ----- |
 | entity_data                | ⚫ | ⚫ | ⚫ | ----- |
