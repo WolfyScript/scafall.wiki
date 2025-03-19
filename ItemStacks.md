@@ -109,8 +109,8 @@ The following table lists the current implementation status of the Data Componen
 | hide_tooltip               | 🟢 | 🟢 | ⚫ | ----- |
 | instrument                 | 🟢 | 🟢 | 🟢 | ----- |
 | intangible_projectile      | 🟢 | 🟢 | 🟢 | ----- |
-| item_model                 | 🟢 | 🟢 | ⚫ | ----- |
-| item_name                  | 🟢 | 🟢 | ⚫ | ----- |
+| item_model                 | 🟢 | 🟢 | 🟢 | ----- |
+| item_name                  | 🟢 | 🟢 | 🟢 | ----- |
 | jukebox_playable           | ⚫ | ⚫ | ⚫ | ----- |
 | lock                       | ⚫ | ⚫ | ⚫ | ----- |
 | lodestone_tracker          | ⚫ | ⚫ | ⚫ | ----- |
