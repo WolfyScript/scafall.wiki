@@ -125,7 +125,7 @@ The following table lists the current implementation status of the Data Componen
 | pot_decorations            | 🔵 | 🟢 | 🟢 | ----- |
 | potion_contents            | ⚫ | ⚫ | ⚫ | ----- |
 | profile                    | 🔵 | ⚫ | 🔵 | ----- |
-| provides_banner_patterns   | ⚫ | ⚫ | ⚫ | ----- |
+| provides_banner_patterns   | ⚫ | 🟢 | ⚫ | ----- |
 | provides_trim_material     | ⚫ | ⚫ | ⚫ | ----- |
 | rarity                     | ⚫ | 🟢 | ⚫ | ----- |
 | recipes                    | 🟢 | 🟢 | 🔴 | Couldn't find API in Sponge to get recipes |
