@@ -80,6 +80,8 @@ The following table lists the current implementation status of the Data Componen
 | bees                       | ⚫ | ⚫ | ⚫ | ----- |
 | block_entity_data          | ⚫ | ⚫ | ⚫ | ----- |
 | block_state                | ⚫ | ⚫ | ⚫ | ----- |
+| blocks_attacks             | ⚫ | ⚫ | ⚫ | ----- |
+| break_sound                | ⚫ | ⚫ | ⚫ | ----- |
 | bucket_entity_data         | ⚫ | ⚫ | ⚫ | ----- |
 | bundle_contents            | 🟢 | 🟢 | ⚫ | ----- |
 | can_break                  | 🟠 | ⚫ | 🟠 | Block preconditions are missing |
@@ -105,8 +107,6 @@ The following table lists the current implementation status of the Data Componen
 | fireworks                  | 🔵 | ⚫ | ⚫ | ----- |
 | food                       | 🟢 | 🟢 | ⚫ | ----- |
 | glider                     | 🟢 | 🟢 | ⚫ | ----- |
-| hide_additional_tooltip    | 🟢 | 🟢 | ⚫ | ----- |
-| hide_tooltip               | 🟢 | 🟢 | ⚫ | ----- |
 | instrument                 | 🟢 | 🟢 | 🟢 | ----- |
 | intangible_projectile      | 🟢 | 🟢 | 🟢 | ----- |
 | item_model                 | 🟢 | 🟢 | 🟢 | ----- |
@@ -125,6 +125,8 @@ The following table lists the current implementation status of the Data Componen
 | pot_decorations            | 🔵 | 🟢 | 🟢 | ----- |
 | potion_contents            | ⚫ | ⚫ | ⚫ | ----- |
 | profile                    | 🔵 | ⚫ | 🔵 | ----- |
+| provides_banner_patterns   | ⚫ | ⚫ | ⚫ | ----- |
+| provides_trim_material     | ⚫ | ⚫ | ⚫ | ----- |
 | rarity                     | ⚫ | 🟢 | ⚫ | ----- |
 | recipes                    | 🟢 | 🟢 | 🔴 | Couldn't find API in Sponge to get recipes |
 | repairable                 | ⚫ | 🟢 | ⚫ | ----- |
@@ -132,11 +134,13 @@ The following table lists the current implementation status of the Data Componen
 | stored_enchantments        | 🟢 | 🟢 | 🟢 | ----- |
 | suspicious_stew_effects    | ⚫ | 🟢 | ⚫ | ----- |
 | tool                       | 🟢 | 🟢 | ⚫ | ----- |
+| tooltip_display            | ⚫ | 🟢 | ⚫ | ----- |
 | tooltip_style              | 🟢 | 🟢 | ⚫ | ----- |
 | trim                       | ⚫ | 🟢 | ⚫ | ----- |
 | unbreakable                | 🟢 | 🟢 | 🟢 | ----- |
 | use_cooldown               | ⚫ | ⚫ | ⚫ | ----- |
 | use_remainder              | ⚫ | ⚫ | ⚫ | ----- |
+| weapon                     | ⚫ | ⚫ | ⚫ | ----- |
 | writable_book_content      | ⚫ | ⚫ | ⚫ | ----- |
 | written_book_content       | ⚫ | ⚫ | ⚫ | ----- |
 
