@@ -80,7 +80,7 @@ The following table lists the current implementation status of the Data Componen
 | bees                       | ⚫ | ⚫ | ⚫ | ----- |
 | block_entity_data          | ⚫ | ⚫ | ⚫ | ----- |
 | block_state                | ⚫ | ⚫ | ⚫ | ----- |
-| blocks_attacks             | ⚫ | ⚫ | ⚫ | ----- |
+| blocks_attacks             | ⚫ | 🟠 | ⚫ | Papers API is still EXPERIMENTAL (missing damage reduction, item damage) |
 | break_sound                | ⚫ | 🟠 | ⚫ | Paper only supports existing Sound Events. Custom radius is ignored |
 | bucket_entity_data         | ⚫ | ⚫ | ⚫ | ----- |
 | bundle_contents            | 🟢 | 🟢 | ⚫ | ----- |
