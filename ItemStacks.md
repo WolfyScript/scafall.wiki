@@ -138,9 +138,9 @@ The following table lists the current implementation status of the Data Componen
 | tooltip_style              | 🟢 | 🟢 | ⚫ | ----- |
 | trim                       | ⚫ | 🟢 | ⚫ | ----- |
 | unbreakable                | 🟢 | 🟢 | 🟢 | ----- |
-| use_cooldown               | ⚫ | ⚫ | ⚫ | ----- |
-| use_remainder              | ⚫ | ⚫ | ⚫ | ----- |
-| weapon                     | ⚫ | ⚫ | ⚫ | ----- |
+| use_cooldown               | ⚫ | 🟢 | ⚫ | ----- |
+| use_remainder              | ⚫ | 🟢 | ⚫ | ----- |
+| weapon                     | ⚫ | 🟢 | ⚫ | ----- |
 | writable_book_content      | ⚫ | ⚫ | ⚫ | ----- |
 | written_book_content       | ⚫ | ⚫ | ⚫ | ----- |
 
