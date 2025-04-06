@@ -81,7 +81,7 @@ The following table lists the current implementation status of the Data Componen
 | block_entity_data          | ⚫ | ⚫ | ⚫ | ----- |
 | block_state                | ⚫ | ⚫ | ⚫ | ----- |
 | blocks_attacks             | ⚫ | ⚫ | ⚫ | ----- |
-| break_sound                | ⚫ | ⚫ | ⚫ | ----- |
+| break_sound                | ⚫ | 🟠 | ⚫ | Paper only supports existing Sound Events. Custom radius is ignored |
 | bucket_entity_data         | ⚫ | ⚫ | ⚫ | ----- |
 | bundle_contents            | 🟢 | 🟢 | ⚫ | ----- |
 | can_break                  | 🟠 | ⚫ | 🟠 | Block preconditions are missing |
