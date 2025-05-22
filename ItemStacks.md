@@ -2,7 +2,7 @@ Scafall distinguishes between **ItemStack** (mutable) and **ItemStackSnapshot** 
 This is mostly done to make it easier to understand which references can be mutated to apply changes.
 
 ## ItemStack
-ItemStacks are mutable and data components on the ItemStack can be fetched, set, and removed.
+ItemStacks are mutable, so it can be assumed that changes to the stack are reflected where ever else the stack is used (like an inventory)
 
 #### Creating an ItemStack
 ```kotlin
@@ -12,13 +12,21 @@ import com.wolfyscript.scafall.identifier.Key
 val stack = ItemStack.of(Key.key(Key.MINECRAFT_NAMESPACE, "stick"))
 ```
 
+> [!tip]
+> When modifying the unwrapped ItemStack value, changes to it are reflected in the wrapper, so rewrapping is not necessary.
+
 #### Create an immutable copy
 ```kotlin
 val immutableStack = stack.snapshot()
 ```
 
+
 ## ItemStackSnapshot
-ItemStackSnapshots are immutable, meaning no changes can be applied. 
+ItemStackSnapshots are immutable, meaning changes to the stack are not applied.  
+
+> [!note]
+> Keep in mind when unwrapping it, you are modifying a copy of the original stack!   
+> Changes to the value **will not be reflected in the wrapper**. 
 
 #### Create a mutable copy
 ```kotlin
@@ -26,6 +34,13 @@ val mutableStack = snapshot.createStack()
 ```
 
 # Data Components
+> [!caution]
+> This part of the API is currently discontinued.  
+> Instead **unwrap the ItemStack/ItemStackSnapshot** and work with the **platform specific features**!
+> 
+
+<details>
+
 The API is very similar to the vanilla Data Component system. In fact, it tries to mirror the vanilla structure of data components as best as possible.  
 Since it is cross-platform, the provided data is converted and applied to the ItemStacks on their native platform (or fallback to Minecraft itself).  
 > [!note]
@@ -144,11 +159,10 @@ The following table lists the current implementation status of the Data Componen
 | writable_book_content      | ⚫ | ⚫ | ⚫ | ----- |
 | written_book_content       | ⚫ | ⚫ | ⚫ | ----- |
 
-# ItemStackConfig
-> [!warning]
-> This is not yet implemented. It is a planned feature for the API. (Replacement for CustomItems in WolfyUtils)
+</details>
 
-ItemStackConfigs wrap a ItemStack and provide additional configuration options, such as overrides.
+# ItemStackConfig
+ItemStackConfigs wrap an ItemStack and provide additional configuration options, such as overrides.
 These overrides are able to modify the data of the wrapped **ItemStack**. They are only applied when required and can take context into account, such as the player, world, scoreboard, etc.
 
 When saved to a config, the **ItemStack** is saved as is with its full data (SNBT), and the overrides are saved in a separate list.  
