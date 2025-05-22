@@ -1,4 +1,3 @@
-# Wrappers
 Wrappers in scafall are kept very simple on purpose. It allows scafall to provide a platform independent API and move quickly on Minecraft updates.   
 
 When having to modify the wrappers value, the platform specific APIs or the Minecraft internals should be used instead.  
