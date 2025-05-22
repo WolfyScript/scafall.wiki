@@ -1,8 +1,8 @@
-Scafall distinguishes between **ItemStack** (mutable) and **ItemStackSnapshot** (immutable) that are both a **ItemStackLike**.
+Scafall distinguishes between **ItemStack** (mutable) and **ItemStackSnapshot** (immutable) that are both a **ItemStackLike**.  
+This is mostly done to make it easier to understand which references can be mutated to apply changes.
 
 ## ItemStack
 ItemStacks are mutable and data components on the ItemStack can be fetched, set, and removed.
-> operations: `set`, `get`, `remove`
 
 #### Creating an ItemStack
 ```kotlin
@@ -18,8 +18,8 @@ val immutableStack = stack.snapshot()
 ```
 
 ## ItemStackSnapshot
-ItemStackSnapshots are immutable, meaning no changes can be applied. Neither a `set` nor `remove` function exists.  
-> operations: `get`
+ItemStackSnapshots are immutable, meaning no changes can be applied. 
+
 #### Create a mutable copy
 ```kotlin
 val mutableStack = snapshot.createStack()
