@@ -1,12 +1,14 @@
-Wrappers in scafall are kept very simple on purpose. It allows scafall to provide a platform independent API and move quickly on Minecraft updates.   
+Wrappers in scafall are kept very simple on purpose.   
+It allows scafall to provide a platform independent API and move quickly on Minecraft updates.   
 
 When having to modify the wrappers value, the platform specific APIs or the Minecraft internals should be used instead.  
 For that, the wrappers can be unwrapped to your specific platform you are working on.    
 
-So for example, in a modding scenario with access to `net.minecraft` you would unwrap it to the Minecraft object, modify it, and wrap it again when necessary.
 
 ## Minecraft Wrapper
-This one is included in the base API.  
+This one is the default and already included in the base API.  
+
+In a modding scenario with access to `net.minecraft` unwrap it to the Minecraft object, modify it, and wrap it again when necessary.
 ```kotlin
 // Get wrapper util
 val wrapper = ScafallProvider.get().minecraftWrapper
