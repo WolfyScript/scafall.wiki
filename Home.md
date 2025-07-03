@@ -6,6 +6,8 @@ Welcome to the scafall wiki!
 
 ## Prerequisites / Disclaimer
 
+### [**What is scafall?**](https://github.com/WolfyScript/scafall/wiki/What-is-scafall%3F)
+
 ### Warning
 * **based on [Kotlin](https://kotlinlang.org/docs/getting-started.html)** and may provide worse DX or not work as expected when using plain Java
 * still in alpha! The **API is not stable**!
@@ -17,7 +19,6 @@ Welcome to the scafall wiki!
 
 ## Getting started:
 
-[**What is scafall?**](https://github.com/WolfyScript/scafall/wiki/What-is-scafall%3F)
 
 
 ```kotlin
