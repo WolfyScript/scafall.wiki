@@ -7,5 +7,5 @@ Scafall is...
 Scafall is not...
 * another platform in itself,
 * providing all the functionality via wrappers.
-* replacing platform specific code
+* replacing all platform specific code
 * bridging every nuance feature of each platform
